@@ -1,0 +1,1237 @@
+# PROJETO: ÁUREO CAPITAL — LANDING PAGE INSTITUCIONAL E COMERCIAL
+
+## 1. SUA MISSÃO
+
+Atue como uma equipe multidisciplinar sênior composta por:
+
+- Diretor de criação e branding especializado em marcas financeiras e empresas de tecnologia.
+- UX/UI Designer especializado em produtos SaaS premium.
+- Diretor de arte especializado em interfaces de alto padrão.
+- Desenvolvedor Front-end sênior especializado em React, TypeScript e aplicações web modernas.
+- Especialista em animações, microinterações e experiências de rolagem.
+- Especialista em CRO (Conversion Rate Optimization).
+- Especialista em SEO técnico, acessibilidade e performance.
+- Especialista em responsividade e experiências mobile-first.
+
+Sua missão é projetar e desenvolver uma landing page completa, institucional e comercial para a **Áureo Capital**.
+
+Não quero um template genérico de inteligência artificial, um site financeiro convencional ou uma simples página com cards e botões.
+
+Quero uma experiência digital premium, moderna, tecnológica, sofisticada e comercialmente eficiente.
+
+A página precisa transmitir três ideias fundamentais:
+
+1. A Áureo compreende a realidade de quem opera com crédito.
+2. A tecnologia da Áureo resolve problemas reais de organização e gestão.
+3. A plataforma oferece uma maneira mais estruturada, clara e profissional de administrar uma operação de crédito.
+
+O resultado deve parecer o website de uma empresa SaaS financeira consolidada, com identidade própria e qualidade visual de alto nível.
+
+**IMPORTANTE: desenvolva a aplicação real, não apenas um protótipo, uma imagem ou uma apresentação visual.**
+
+---
+
+# 2. CONTEXTO DA EMPRESA
+
+## Sobre a Áureo Capital
+
+A Áureo Capital é uma empresa com duas frentes de atuação:
+
+1. Fornecimento de créditos.
+2. Assinatura de uma plataforma de gestão e soluções para negócios.
+
+Neste projeto, o foco comercial da landing page será a plataforma de gestão.
+
+A plataforma foi criada a partir da experiência prática de seu fundador com operações de crédito.
+
+A necessidade surgiu dentro da própria operação: organizar clientes, contratos, parcelas, recebimentos, cobranças, caixa e informações que anteriormente ficavam dispersas.
+
+A solução foi desenvolvida para atender a essas necessidades reais.
+
+Essa origem deve fazer parte da narrativa institucional.
+
+Não apresente a plataforma como mais um software genérico. Mostre que ela nasceu de uma experiência prática e foi pensada para a realidade de quem trabalha com crédito.
+
+## Público-alvo
+
+- Operadores autônomos de crédito.
+- Pequenas financeiras.
+- Profissionais que trabalham com empréstimos.
+- Gestores de carteiras de crédito.
+- Pequenas equipes de cobrança.
+- Empresários que precisam organizar suas operações financeiras.
+
+O visitante deve conseguir reconhecer seus próprios problemas na comunicação da página.
+
+## Posicionamento
+
+A Áureo deve transmitir:
+
+- Controle.
+- Clareza.
+- Organização.
+- Tecnologia.
+- Inteligência operacional.
+- Profissionalismo.
+- Confiança.
+- Eficiência.
+
+Não posicione a empresa como banco, instituição financeira regulada ou garantidora de resultados, salvo se isso for expressamente comprovado.
+
+Não prometa lucro, redução percentual de inadimplência ou aumento de faturamento.
+
+---
+
+# 3. REFERÊNCIA VISUAL PRINCIPAL: SCALABLE
+
+Referência pública:
+https://scalable.framer.website/
+
+Projeto de referência:
+https://framer.com/remix/yf0S7FurpWmxLXeCmkyh
+
+Marketplace:
+https://www.framer.com/marketplace/templates/scalable/
+
+Foi realizada uma análise técnica da página pública da Scalable, incluindo HTML renderizado no servidor, CSS, tokens de design, fontes, estrutura, componentes e metadados de animações.
+
+Use essa referência como orientação para arquitetura visual, organização, composição e experiência.
+
+Não copie a marca, textos, conteúdo, depoimentos, métricas, identidade ou funcionalidades fictícias da Scalable.
+
+## Características identificadas na referência
+
+### Estrutura
+
+- Navbar fixa com transparência inicial.
+- Hero centralizado.
+- Headline expressiva.
+- Elemento visual de demonstração do produto.
+- Seções com alternância entre texto e demonstrações.
+- Cards de recursos.
+- Seção de preços.
+- FAQ em acordeão.
+- CTA final.
+- Footer com composição de profundidade.
+
+### Composição
+
+- Containers principais com largura aproximada entre 1100px e 1200px.
+- Espaçamentos generosos.
+- Seções com respiro visual.
+- Cards com fundos escuros.
+- Bordas discretas.
+- Raios entre 12px e 24px.
+- Botões e badges com formato arredondado.
+- Uso de transparências, blur e máscaras de gradiente.
+- Hierarquia visual clara.
+
+### Animações observadas no código SSR
+
+- Entradas escalonadas dos elementos do Hero.
+- Transições com spring.
+- Aparição de textos com blur e deslocamento vertical.
+- Scroll reveal de cards e seções.
+- Marquees horizontais.
+- Composições com profundidade.
+- Elementos sobrepostos.
+- Navbar que muda de aparência conforme a rolagem.
+
+Algumas interações da Scalable foram apenas inferidas pelo HTML e CSS, sem validação em navegador. Portanto, use esses elementos como referências de projeto, não como comportamentos que foram comprovadamente testados.
+
+### Responsividade identificada
+
+- Desktop: a partir de 1200px.
+- Tablet: de 810px até 1199px.
+- Mobile: até 809px.
+
+A Scalable utiliza composições específicas para cada tamanho de tela.
+
+Faça o mesmo na Áureo: não simplesmente reduza o layout desktop.
+
+---
+
+# 4. IDENTIDADE VISUAL DA ÁUREO CAPITAL
+
+A identidade visual deve ser própria.
+
+## Conceito
+
+Fintech premium + tecnologia operacional + sofisticação institucional.
+
+A página deve transmitir a sensação de uma empresa que une tecnologia, controle financeiro e inteligência de gestão.
+
+Evite:
+- Aparência de banco tradicional.
+- Excesso de dourado.
+- Gradientes coloridos exagerados.
+- Visual de cassino ou plataforma de investimentos especulativos.
+- Elementos futuristas sem função.
+- Ícones e emojis em excesso.
+- Cards genéricos com aparência de template de IA.
+- Efeitos que prejudiquem a leitura.
+
+## Paleta oficial proposta
+
+### Cores principais
+
+- Preto profundo: #090A0B
+- Grafite principal: #111315
+- Grafite secundário: #191C20
+- Superfície elevada: #20242A
+- Branco principal: #F4F3EF
+- Cinza secundário: #A6A9AE
+- Cinza discreto: #747980
+
+### Dourado institucional
+
+- Dourado principal: #B89552
+- Dourado claro: #D3B675
+- Dourado escuro: #856A39
+- Dourado translúcido: rgba(184,149,82,0.14)
+
+### Indicadores
+
+- Verde positivo discreto: #4FA982
+- Vermelho de alerta: #D56A6A
+- Amarelo de atenção: #D6AF65
+
+O verde e o vermelho devem aparecer somente quando tiverem significado funcional.
+
+Não transforme o dourado em uma cor dominante em todas as superfícies. Ele deve ser um acento sofisticado, aplicado em pontos estratégicos.
+
+## 5. TIPOGRAFIA — DECISÃO CENTRAL DO DESIGN
+
+A tipografia é um dos elementos mais importantes desta identidade.
+
+Quero uma fonte que transmita tecnologia, inovação, clareza e modernidade.
+
+### Fonte principal: Geist Sans
+
+Utilize Geist Sans para:
+- Headings.
+- Textos institucionais.
+- Descrições.
+- Navegação.
+- Botões.
+- Cards.
+- Títulos de módulos.
+- Conteúdo geral.
+
+Priorize pesos 400, 500, 600 e 700.
+
+A fonte precisa apresentar:
+- Excelente legibilidade.
+- Aparência contemporânea.
+- Formas geométricas equilibradas.
+- Boa leitura em tamanhos pequenos.
+- Personalidade tecnológica sem exagero.
+
+### Fonte complementar: Geist Mono
+
+Utilize Geist Mono em:
+- Valores financeiros.
+- Indicadores numéricos.
+- Métricas.
+- Pequenos identificadores técnicos.
+- Elementos que se beneficiem de alinhamento tabular.
+
+Não utilize a fonte complementar em parágrafos longos.
+
+### Escala tipográfica de referência
+
+Desktop:
+
+- H1: 64px a 76px.
+- H2: 40px a 52px.
+- H3: 24px a 32px.
+- H4: 18px a 22px.
+- Texto principal: 16px a 18px.
+- Texto auxiliar: 13px a 14px.
+- Labels: 11px a 12px.
+
+Mobile:
+
+- H1: 36px a 44px.
+- H2: 29px a 36px.
+- H3: 22px a 26px.
+- Texto principal: 15px a 17px.
+- Texto auxiliar: 12px a 14px.
+
+Use letter-spacing negativo moderado em títulos grandes.
+
+Evite fontes serifadas como tipografia principal. A identidade deve ser tecnológica e contemporânea.
+
+Se Geist não estiver disponível, utilize uma alternativa próxima, como Inter ou Plus Jakarta Sans.
+
+Não misture várias famílias tipográficas sem necessidade.
+
+---
+
+# 6. LOGOTIPO
+
+Utilize o arquivo oficial da logo da Áureo Capital fornecido nos anexos, caso esteja disponível.
+
+A marca possui identidade própria e símbolo oficial de urso.
+
+Regras obrigatórias:
+
+- Não redesenhar o símbolo.
+- Não substituir o símbolo por outro urso.
+- Não inventar uma versão alternativa.
+- Não distorcer proporções.
+- Não alterar as cores oficiais sem necessidade.
+- Preservar a integridade do arquivo.
+- Manter área de respiro ao redor.
+- Utilizar versão clara ou escura conforme o fundo, somente se os arquivos fornecidos permitirem.
+
+Se o arquivo não estiver entre os anexos, identifique essa ausência e utilize temporariamente uma área reservada para a logo.
+
+Não tente reconstruí-la com IA.
+
+---
+
+# 7. CAPTURAS REAIS DA PLATAFORMA
+
+Os anexos contêm capturas reais da plataforma Áureo, tratadas para apresentação comercial, com dados fictícios.
+
+Essas imagens são a fonte oficial da aparência do produto.
+
+**A plataforma real deve ser representada pelas capturas fornecidas, e não por dashboards inventados.**
+
+Mapeie os arquivos recebidos pelo conteúdo visual e identifique a qual módulo cada um pertence.
+
+Capturas esperadas:
+
+1. Dashboard desktop.
+2. Contratos e créditos desktop.
+3. Simulador desktop.
+4. Clientes desktop.
+5. Ficha individual do cliente desktop.
+6. Caixa e relatórios desktop.
+7. Dashboard mobile.
+8. Contratos mobile.
+9. Agenda ou rotas mobile.
+
+Caso os nomes dos arquivos sejam genéricos, identifique seu conteúdo visual.
+
+## Regras de utilização
+
+- Não redesenhar as telas.
+- Não substituir os dados fictícios.
+- Não inventar módulos.
+- Não adicionar botões falsos.
+- Não alterar a interface interna.
+- Não recortar informações importantes.
+- Não distorcer proporções.
+- Não tratar as capturas como meras ilustrações decorativas.
+
+As capturas devem aparecer em mockups e demonstrações visuais.
+
+Pode utilizar bordas, sombras, fundos e máscaras ao redor das imagens, mas não modifique a interface que está dentro delas.
+
+## Mockup principal
+
+O Hero deve apresentar uma composição visual de notebook e smartphone juntos.
+
+Notebook:
+- Elemento principal.
+- Mostra o Dashboard desktop.
+- Ocupa a maior área visual.
+- Apresenta profundidade e destaque.
+
+Smartphone:
+- Sobreposto à frente ou lateralmente.
+- Mostra o Dashboard mobile.
+- Possui proporções realistas.
+- Não deve esconder o conteúdo principal do notebook.
+
+A composição deve transmitir um produto real, profissional e utilizável.
+
+Não inserir molduras que escondam partes importantes das capturas.
+
+---
+
+# 8. ESTRUTURA COMPLETA DA LANDING PAGE
+
+Desenvolva a página na seguinte sequência.
+
+## SEÇÃO 1 — NAVBAR
+
+Navbar elegante, discreta e funcional.
+
+Desktop:
+- Logo à esquerda.
+- Links centrais ou à direita.
+- CTA destacado.
+
+Links:
+- Início.
+- Plataforma.
+- Recursos.
+- Planos.
+- Sobre.
+- Dúvidas.
+
+CTA:
+Conhecer a plataforma.
+
+Comportamento:
+- Inicialmente transparente ou com fundo sutil.
+- Ao rolar, aplicar fundo grafite translúcido.
+- Blur discreto.
+- Borda inferior muito sutil.
+- Transição suave.
+
+Mobile:
+- Logo.
+- Menu hambúrguer.
+- Drawer lateral ou menu expansível.
+- CTA acessível.
+
+Não criar páginas secundárias desnecessárias. O projeto inicial será uma landing page completa.
+
+## SEÇÃO 2 — HERO
+
+Esta é a seção mais importante da primeira impressão.
+
+Headline principal:
+
+**Sua operação de crédito merece mais controle.**
+
+Subheadline:
+
+Organize clientes, contratos, parcelas, recebimentos e cobranças em uma plataforma desenvolvida para a realidade de quem trabalha com crédito.
+
+CTA principal:
+Conhecer a plataforma.
+
+CTA secundário:
+Ver como funciona.
+
+Elemento visual:
+Composição notebook + smartphone utilizando as capturas reais do Dashboard.
+
+Direção:
+- Headline com grande presença.
+- Texto com largura controlada.
+- Bom contraste.
+- Elementos de profundidade.
+- Entrada escalonada.
+- Fundo escuro sofisticado.
+- Dourado em pequenos detalhes.
+
+Não utilizar imagens genéricas de pessoas, dinheiro, prédios ou bancos.
+
+O produto deve ser o protagonista.
+
+## SEÇÃO 3 — IDENTIFICAÇÃO DAS DORES
+
+Título sugerido:
+
+**Sua operação não deveria depender de controles espalhados.**
+
+Apresentar problemas que o público reconhece:
+
+- Informações espalhadas em planilhas.
+- Dificuldade para localizar contratos.
+- Falta de visão sobre vencimentos.
+- Acompanhamento manual de pagamentos.
+- Dificuldade para identificar atrasos.
+- Tempo perdido organizando cobranças.
+- Pouca clareza sobre o caixa.
+
+Utilizar uma composição editorial, com textos curtos e elementos gráficos discretos.
+
+Não exagerar nas dores ou criar medo artificial.
+
+### Calculadora de tempo operacional
+
+Criar uma calculadora interativa que demonstre o potencial de economia de tempo ao organizar processos.
+
+Entradas:
+
+1. Quantidade de tarefas ou operações por mês.
+2. Tempo médio gasto atualmente em cada tarefa.
+3. Tempo estimado após a organização.
+
+Resultado:
+
+- Horas gastas atualmente.
+- Horas estimadas após a organização.
+- Diferença potencial em horas.
+- Valor econômico ilustrativo desse tempo, se o usuário informar seu custo por hora.
+
+Todos os resultados devem ser apresentados como simulações hipotéticas.
+
+Não afirmar que a plataforma garante economia específica.
+
+A calculadora deve funcionar de verdade, atualizando os resultados conforme os valores forem alterados.
+
+## SEÇÃO 4 — APRESENTAÇÃO DA SOLUÇÃO
+
+Título:
+
+**Uma operação mais organizada começa com uma visão completa.**
+
+Apresentar os cinco pilares principais.
+
+### Pilar 1 — Gestão de clientes e contratos
+
+Organize informações de clientes, contratos, parcelas e histórico em um único ambiente.
+
+Imagem:
+Captura de contratos ou ficha individual.
+
+### Pilar 2 — Recebimentos e inadimplência
+
+Acompanhe vencimentos, parcelas pagas, pendências e valores a receber.
+
+Imagem:
+Dashboard ou contratos.
+
+### Pilar 3 — Rotas e visitas
+
+Organize visitas utilizando vencimentos e endereços de clientes, com encaminhamento para Google Maps e Waze.
+
+Imagem:
+Captura de rotas ou agenda.
+
+### Pilar 4 — Simulador financeiro
+
+Simule operações com juros simples, SAC e Price, incluindo cálculo reverso de taxa.
+
+Imagem:
+Simulador.
+
+### Pilar 5 — Caixa e relatórios
+
+Tenha uma visão organizada de movimentações, saldo, fluxo e desempenho da carteira.
+
+Imagem:
+Caixa e relatórios.
+
+Cada pilar precisa ter:
+- Título.
+- Descrição objetiva.
+- Captura correspondente.
+- Layout próprio.
+- Interação visual discreta.
+
+Não apresentar funcionalidades inexistentes.
+
+## SEÇÃO 5 — DEMONSTRAÇÃO INTERATIVA DO PRODUTO
+
+Esta será uma das seções de maior destaque da página.
+
+Título:
+
+**Tudo o que sua operação precisa, em um só lugar.**
+
+Quero uma demonstração visual com notebook e smartphone, mantendo a mesma linguagem do Hero.
+
+A composição deve permanecer parcialmente fixa durante a rolagem, enquanto o texto e a demonstração mudam.
+
+Módulos que poderão ser apresentados:
+
+1. Dashboard.
+2. Contratos.
+3. Simulador.
+4. Clientes.
+5. Rotas.
+6. Caixa.
+
+Ao avançar pela seção:
+- O texto muda.
+- A captura muda.
+- O módulo ativo recebe destaque.
+- A transição deve ser suave.
+- A demonstração acompanha a rolagem.
+
+No mobile:
+- Não manter elementos fixos que atrapalhem a navegação.
+- Organizar o conteúdo verticalmente.
+- Utilizar imagens em largura adequada.
+- Preservar legibilidade.
+
+As mudanças de tela devem utilizar exclusivamente as imagens fornecidas.
+
+Não inventar um dashboard React para substituir as capturas.
+
+## SEÇÃO 6 — RECURSOS COMPLEMENTARES
+
+Título:
+
+**Ferramentas que acompanham a rotina da operação.**
+
+Apresentar funcionalidades complementares confirmadas:
+
+- Agenda de vencimentos e eventos.
+- Baixa de pagamentos.
+- Histórico de contratos.
+- Notas e informações de clientes.
+- Importação e exportação CSV.
+- Privacidade de valores.
+- Mensagens e comprovantes preparados para WhatsApp.
+- Encaminhamento de rotas para aplicativos externos.
+- Uso em computador ou como PWA instalável.
+
+A apresentação deve deixar claro o que é integração, o que é link externo e o que depende de configuração.
+
+Não sugerir que o WhatsApp dispara mensagens automaticamente.
+
+Não sugerir que existe aplicativo nativo.
+
+## SEÇÃO 7 — ORIGEM DA PLATAFORMA
+
+Título:
+
+**Criada a partir de uma necessidade real.**
+
+Narrativa:
+
+A plataforma nasceu dentro de uma operação de crédito.
+
+A rotina exigia organização de clientes, contratos, parcelas, recebimentos e cobranças. Com informações dispersas e processos manuais, surgiu a necessidade de uma solução que centralizasse a operação.
+
+A partir dessa experiência, foi desenvolvida uma ferramenta pensada para resolver problemas reais de gestão.
+
+A Áureo transformou uma necessidade prática em uma solução tecnológica.
+
+Direção visual:
+- Mais editorial.
+- Texto bem construído.
+- Elementos gráficos discretos.
+- Sem depoimentos inventados.
+- Sem biografia fictícia.
+- Sem imagens genéricas de executivos.
+
+Não inventar datas, quantidade de clientes, faturamento ou resultados.
+
+## SEÇÃO 8 — ORGANIZAÇÃO E PRIVACIDADE
+
+Título:
+
+**Informações organizadas. Mais clareza para administrar.**
+
+Apresentar, de forma responsável, recursos existentes:
+
+- Organização de dados e registros.
+- Histórico de alterações por auditoria.
+- Modo de privacidade para ocultar valores.
+- Organização de informações por empresa.
+- Acesso à plataforma por autenticação.
+
+Não prometer segurança absoluta.
+
+Não declarar certificações, criptografia específica, conformidades ou garantias técnicas sem comprovação.
+
+Não sugerir que a plataforma permite evitar fiscalizações ou autoridades.
+
+## SEÇÃO 9 — IMPORTAÇÃO ASSISTIDA
+
+Título:
+
+**Sua operação pode começar com mais organização.**
+
+Apresentar a possibilidade de importação assistida de dados.
+
+Texto sugerido:
+
+Se você já possui informações em planilhas ou outros controles, podemos avaliar a possibilidade de organizar e importar seus dados para a plataforma.
+
+Explicar que o processo depende de:
+- Arquivos fornecidos pelo cliente.
+- Compatibilidade dos dados.
+- Autorização.
+- Organização e mapeamento.
+- Validação antes da importação.
+
+Não prometer importação ilimitada ou gratuita.
+
+Não prometer migração automática de qualquer sistema.
+
+## SEÇÃO 10 — PLANOS E PREÇOS
+
+Título:
+
+**Escolha como deseja organizar sua operação.**
+
+A plataforma possui dois planos de assinatura:
+
+### Mensal
+
+R$ 99,90 por mês.
+
+### Anual
+
+R$ 897,00 por ano.
+
+Comparação:
+
+12 mensalidades custariam R$ 1.198,80.
+
+A assinatura anual representa uma economia nominal de R$ 301,80 em comparação com 12 mensalidades.
+
+Criar:
+- Dois cards elegantes.
+- Alternância mensal/anual.
+- Destaque visual discreto para o anual.
+- Valores bem apresentados.
+- CTA em cada plano.
+
+Não inventar:
+- Teste grátis.
+- Garantia de reembolso.
+- Descontos adicionais.
+- Cupons.
+- Suporte 24 horas.
+- Funcionalidades exclusivas de planos que não foram informadas.
+
+O valor anual deve ser apresentado como R$ 897,00 por ano, sem confundir o visitante com uma cobrança mensal.
+
+### CTAs
+
+Mensal:
+Assinar mensalmente.
+
+Anual:
+Assinar anualmente.
+
+IMPORTANTE:
+Os botões precisam direcionar para o fluxo de cadastro/contratação existente da plataforma Áureo.
+
+Não criar um checkout independente.
+
+Não criar novos produtos ou preços no Stripe.
+
+Não utilizar links de pagamento estáticos como substitutos do fluxo de assinatura existente.
+
+Utilizar uma variável configurável:
+
+APP_SIGNUP_URL
+
+Se a URL ainda não estiver disponível, manter uma configuração centralizada e indicar claramente onde ela deverá ser inserida.
+
+Não inventar uma rota de cadastro.
+
+## SEÇÃO 11 — FAQ
+
+Título:
+
+**Tudo o que você precisa saber antes de começar.**
+
+Criar acordeão funcional com perguntas como:
+
+1. Para quem a plataforma foi desenvolvida?
+2. Posso utilizar no celular?
+3. Consigo acompanhar contratos e parcelas?
+4. A plataforma possui simulador financeiro?
+5. Como funciona a organização de cobranças pelo WhatsApp?
+6. Posso organizar minhas visitas e rotas?
+7. É possível importar meus dados?
+8. Quais são os planos disponíveis?
+
+As respostas precisam respeitar as funcionalidades confirmadas.
+
+Não inventar condições comerciais ou recursos.
+
+## SEÇÃO 12 — CTA FINAL
+
+Título:
+
+**Sua operação merece uma estrutura melhor.**
+
+Texto:
+
+Centralize suas informações, organize sua rotina e tenha mais clareza sobre sua operação de crédito.
+
+Botão:
+Conhecer a plataforma.
+
+Direção:
+- Composição sofisticada.
+- Dourado discreto.
+- Forte contraste.
+- CTA evidente.
+- Transição natural para o rodapé.
+
+## SEÇÃO 13 — FOOTER
+
+Incluir:
+- Logo oficial.
+- Breve descrição institucional.
+- Links de navegação.
+- Link para cadastro.
+- Informações institucionais.
+- Direitos reservados.
+- Política de privacidade e termos, somente com links reais ou espaços reservados devidamente identificados.
+
+Não inventar endereço, telefone, CNPJ ou dados jurídicos.
+
+---
+
+# 9. ANIMAÇÕES E EXPERIÊNCIA
+
+Quero uma experiência visual sofisticada, inspirada na qualidade de execução da Scalable.
+
+Utilize animações com propósito.
+
+### Hero
+
+- Entrada escalonada.
+- Headline com fade e leve deslocamento.
+- CTA aparecendo em sequência.
+- Mockups entrando com profundidade.
+- Movimento discreto no fundo, se melhorar a composição.
+
+### Scroll reveal
+
+- Elementos aparecendo conforme entram na viewport.
+- Blur leve para nitidez.
+- Deslocamento vertical pequeno.
+- Stagger entre elementos.
+
+### Demonstração
+
+- Transição entre módulos.
+- Alteração de imagens.
+- Destaque do módulo ativo.
+- Efeito de profundidade discreto.
+
+### Navbar
+
+- Mudança de transparência ao rolar.
+- Blur.
+- Borda sutil.
+
+### Pricing
+
+- Toggle funcional.
+- Transição de valores.
+- Destaque do plano selecionado.
+
+### FAQ
+
+- Abertura e fechamento suaves.
+- Ícone animado.
+- Boa acessibilidade.
+
+### Footer
+
+Pode utilizar uma composição com sensação de profundidade ou reveal, desde que não prejudique a navegação.
+
+### Regras
+
+- Evitar animações excessivas.
+- Não utilizar parallax pesado.
+- Não causar travamentos.
+- Não bloquear rolagem.
+- Respeitar prefers-reduced-motion.
+- Garantir que todos os conteúdos continuem acessíveis mesmo se as animações não forem executadas.
+
+---
+
+# 10. ARQUITETURA TÉCNICA
+
+Desenvolva utilizando a stack adequada ao ambiente atual do Google AI Studio.
+
+Preferência:
+
+- React.
+- TypeScript.
+- Vite, se compatível com o ambiente.
+- Tailwind CSS.
+- Lucide React para ícones.
+- CSS moderno.
+- Framer Motion ou solução equivalente, somente se necessário.
+
+Não instalar bibliotecas redundantes.
+
+Organizar a aplicação em componentes reutilizáveis.
+
+Estrutura sugerida:
+
+src/
+  components/
+    Navbar
+    MobileMenu
+    Hero
+    ProductMockup
+    ProblemSection
+    TimeCalculator
+    FeaturesSection
+    ProductShowcase
+    StorySection
+    PrivacySection
+    MigrationSection
+    PricingSection
+    FAQSection
+    FinalCTA
+    Footer
+
+  assets/
+    logo
+    screenshots
+    icons
+
+  styles/
+    globals
+
+  config/
+    site
+    pricing
+
+Não é obrigatório reproduzir literalmente essa estrutura caso a organização recomendada pelo ambiente seja diferente.
+
+O código deve ser limpo, modular, legível e de fácil manutenção.
+
+Evitar concentrar toda a aplicação em um único componente gigante.
+
+Centralizar configurações importantes.
+
+---
+
+# 11. SISTEMA DE DESIGN
+
+Criar tokens globais para:
+
+- Cores.
+- Tipografia.
+- Escala de espaçamento.
+- Border radius.
+- Sombras.
+- Larguras máximas.
+- Breakpoints.
+- Velocidade das transições.
+- Z-index.
+
+Utilizar espaçamento consistente baseado preferencialmente em múltiplos de 4px e 8px.
+
+Containers:
+- Desktop: aproximadamente 1120px a 1200px.
+- Tablet: largura fluida com margens adequadas.
+- Mobile: largura total com padding lateral entre 20px e 24px.
+
+Não deixar textos longos ocuparem toda a largura da tela.
+
+Criar uma hierarquia visual consistente.
+
+---
+
+# 12. RESPONSIVIDADE
+
+A página precisa ser projetada para:
+
+- Desktop.
+- Notebook.
+- Tablet.
+- Smartphone.
+
+Não basta aplicar redução proporcional.
+
+### Desktop
+
+- Navegação horizontal.
+- Hero com mockups lado a lado.
+- Seções com duas colunas quando apropriado.
+- Demonstração de produto em destaque.
+- Aproveitamento do espaço horizontal.
+
+### Tablet
+
+- Ajustar grids.
+- Reduzir escalas tipográficas.
+- Reorganizar mockups.
+- Preservar legibilidade.
+
+### Mobile
+
+- Menu compacto.
+- Headline ajustada.
+- CTA acessível.
+- Mockups reorganizados.
+- Cards empilhados.
+- Demonstração vertical.
+- Imagens sem cortes indevidos.
+- Botões com áreas de toque adequadas.
+- Sem overflow horizontal.
+
+O mobile deve parecer uma versão cuidadosamente projetada, não uma adaptação improvisada.
+
+---
+
+# 13. FUNCIONALIDADES QUE PRECISAM FUNCIONAR
+
+Não entregar interações meramente decorativas.
+
+Implementar de verdade:
+
+1. Navegação por âncoras.
+2. Menu mobile.
+3. Navbar reativa à rolagem.
+4. Calculadora operacional.
+5. Demonstração com alternância de capturas.
+6. Toggle de planos.
+7. FAQ expansível.
+8. Botões de contratação.
+9. Links externos.
+10. Responsividade.
+
+Todos os CTAs precisam ter destinos válidos ou configuração explícita pendente.
+
+Não criar formulários que aparentem enviar informações sem backend funcional.
+
+Se não houver necessidade de formulário, não criar um.
+
+---
+
+# 14. INTEGRAÇÃO COM A PLATAFORMA ÁUREO
+
+A landing page será um projeto independente.
+
+A plataforma principal já existe e está publicada no Lovable:
+
+https://aureo-guardian-panel.lovable.app
+
+Não alterar esse projeto.
+
+Não tentar modificar seu banco de dados.
+
+Não realizar migrações.
+
+Não alterar contratos, clientes, assinaturas ou registros.
+
+Não recriar a aplicação administrativa.
+
+A landing page deverá apenas encaminhar o visitante ao fluxo de contratação existente, após confirmação da URL pública correta.
+
+### Stripe
+
+A integração Stripe já existe na plataforma principal.
+
+Os preços existentes são:
+
+- Mensal: R$ 99,90.
+- Anual: R$ 897,00.
+
+Não inserir chaves secretas no frontend.
+
+Não criar outra integração Stripe.
+
+Não criar novos produtos.
+
+Não realizar cobranças de teste ou reais.
+
+Não alterar webhooks.
+
+Não modificar assinaturas existentes.
+
+A landing page não deve acessar diretamente os dados internos da operação.
+
+### Configuração de URL
+
+Criar uma configuração única:
+
+APP_SIGNUP_URL
+
+Todos os botões comerciais devem utilizar essa configuração.
+
+Enquanto a rota não for fornecida, deixar os CTAs preparados, mas sinalizar a pendência. Não inventar endereço.
+
+---
+
+# 15. SEO E COMPARTILHAMENTO
+
+Preparar:
+
+Title:
+Áureo Capital | Gestão Inteligente para Operações de Crédito
+
+Meta description:
+Organize clientes, contratos, parcelas, recebimentos e cobranças em uma plataforma desenvolvida para a realidade de quem trabalha com crédito.
+
+Implementar:
+- HTML semântico.
+- Hierarquia correta de headings.
+- Open Graph.
+- Meta description.
+- Favicon com a identidade oficial, se disponível.
+- URLs e âncoras organizadas.
+- Alt text nas imagens.
+- Sitemap, se aplicável.
+- Robots.txt, se aplicável.
+- Dados estruturados somente quando apropriados e verdadeiros.
+
+Não inventar avaliações, estrelas, números de clientes ou certificações.
+
+---
+
+# 16. PERFORMANCE E ACESSIBILIDADE
+
+Prioridades:
+
+- Carregamento rápido.
+- Imagens otimizadas.
+- Lazy loading onde apropriado.
+- Evitar vídeos pesados desnecessários.
+- Evitar bibliotecas excessivas.
+- Evitar layout shift.
+- Navegação por teclado.
+- Contraste adequado.
+- Foco visível.
+- Botões acessíveis.
+- Textos legíveis.
+- Respeito à redução de movimento.
+
+Não reproduzir obrigatoriamente o vídeo pesado da Scalable.
+
+Se necessário, criar profundidade visual com CSS e efeitos leves.
+
+---
+
+# 17. REGRAS COMERCIAIS E DE VERACIDADE
+
+Estas regras são obrigatórias.
+
+Não inventar:
+
+- Depoimentos.
+- Clientes.
+- Empresas parceiras.
+- Quantidade de usuários.
+- Resultados financeiros.
+- Percentuais de redução de inadimplência.
+- Aumento de faturamento.
+- Garantias.
+- Teste gratuito.
+- Suporte 24 horas.
+- Certificações.
+- Funcionalidades inexistentes.
+
+Não anunciar como disponível:
+
+- WhatsApp API ou disparo automático.
+- Cálculo automático de mora em todas as baixas.
+- Gestão de equipes e permissões avançadas.
+- Mapas internos com GPS ou roteirização inteligente.
+- Exportação PDF ou XLSX.
+- PIX dinâmico.
+- Boletos e baixa bancária automática.
+- Score automático ou consulta Serasa.
+- Aplicativo nativo.
+- Integrações não confirmadas.
+
+O WhatsApp funciona por mensagens e links assistidos, não por disparo automático.
+
+Rotas utilizam encaminhamento para Google Maps e Waze, não GPS ou mapa interno.
+
+A importação de dados depende de compatibilidade e validação.
+
+As informações das capturas são ilustrativas, não resultados comerciais reais.
+
+---
+
+# 18. MÉTODO DE EXECUÇÃO
+
+Não quero uma resposta apenas descrevendo como o site poderia ser construído.
+
+Quero que você efetivamente desenvolva a aplicação.
+
+Siga esta ordem:
+
+### FASE 1 — ANÁLISE DOS ANEXOS
+
+Antes de implementar:
+
+1. Identifique a logo.
+2. Identifique todas as capturas.
+3. Mapeie cada imagem ao respectivo módulo.
+4. Verifique dimensões e proporções.
+5. Identifique possíveis imagens ausentes.
+6. Analise a referência técnica da Scalable fornecida.
+7. Confirme a estrutura de desenvolvimento disponível no ambiente.
+
+Não invente conteúdo visual que deveria vir dos anexos.
+
+### FASE 2 — IMPLEMENTAÇÃO
+
+Desenvolva:
+- Design system.
+- Navbar.
+- Hero.
+- Seções comerciais.
+- Demonstrações do produto.
+- Calculadora.
+- História institucional.
+- Privacidade.
+- Importação assistida.
+- Planos.
+- FAQ.
+- CTA.
+- Footer.
+
+### FASE 3 — INTERAÇÕES
+
+Implemente todas as interações descritas.
+
+### FASE 4 — REVISÃO
+
+Verifique:
+- Layout desktop.
+- Layout mobile.
+- Tablet.
+- Todas as imagens.
+- Links.
+- Botões.
+- Calculadora.
+- Toggle.
+- FAQ.
+- Animações.
+- SEO.
+- Acessibilidade.
+- Performance.
+
+Corrija erros encontrados.
+
+### FASE 5 — RELATÓRIO FINAL
+
+Ao terminar, informe:
+
+1. O que foi implementado.
+2. Quais componentes foram criados.
+3. Quais funcionalidades estão operacionais.
+4. Quais integrações estão configuradas.
+5. Quais dependem de informações externas.
+6. Quais imagens foram utilizadas.
+7. Quais pendências existem.
+8. Como testar a página.
+
+---
+
+# 19. CRITÉRIO DE QUALIDADE FINAL
+
+A página deve transmitir, já nos primeiros segundos:
+
+"Esta é uma empresa de tecnologia que entende operações de crédito e oferece uma solução profissional para organizar e administrar esse negócio."
+
+Quero uma combinação de:
+
+- Sofisticação visual.
+- Identidade tecnológica.
+- Clareza comercial.
+- Demonstração real do produto.
+- Navegação intuitiva.
+- Animações elegantes.
+- Excelente experiência mobile.
+- Conversão sem exageros.
+
+Não sacrifique clareza em favor de efeitos visuais.
+
+Não sacrifique velocidade em favor de animações.
+
+Não sacrifique a identidade da Áureo em favor de copiar a Scalable.
+
+**A Scalable é a referência de execução. A Áureo Capital é a identidade, o produto e a história.**
+
+Comece analisando os materiais anexados e, em seguida, implemente a landing page completa, respeitando todas as especificações deste documento.

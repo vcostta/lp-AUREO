@@ -1,0 +1,6 @@
+{
+  "name": "Áureo Capital",
+  "description": "Plataforma de gestão para operações de crédito. Organize clientes, contratos, parcelas, recebimentos, rotas e relatórios em um único ambiente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
